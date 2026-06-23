@@ -1,6 +1,0 @@
-flask
-numpy
-tensorflow-cpu
-flask_cors
-pillow
-gunicorn

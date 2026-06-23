@@ -1,6 +1,0 @@
-diffusers
-transformers
-torch
-safetensors
-accelerate
-
