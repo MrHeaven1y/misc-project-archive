@@ -1,104 +1,66 @@
 # Misc Project Archive
 
-A curated collection of miscellaneous software, machine learning, data science, visualization, and experimental projects developed over time.
-
-## Overview
+A curated catalog of responsive web applications, templates, and utilities.
 
 This repository serves as a centralized archive for projects created during learning, experimentation, research, academic work, and personal development. The projects included here span different domains, technologies, and complexity levels.
 
-Rather than leaving older work scattered across multiple repositories, this archive preserves them in a single location for reference, documentation, and future exploration.
+---
 
-## Repository Goals
+## 📁 Repository Contents
 
-* Preserve completed and historical projects.
-* Store prototypes and experimental implementations.
-* Showcase technical growth and learning progression.
-* Maintain a reference library of reusable code and ideas.
-* Organize projects that no longer require active maintenance.
+This archive contains the following projects:
 
-## Project Categories
+### 1. 🌐 Premium Landing Page (`landing_page/`)
+A responsive, modern marketing landing page featuring elegant CSS, interactive components, and customizable tables.
+* **Tech Stack**: HTML5, Vanilla CSS, JavaScript.
+* **Features**:
+  - Interactive pricing cards with dynamic pricing plans.
+  - Fully responsive grid layout optimized for mobile and desktop screens.
+  - Interactive JavaScript scripts (`pricing.js`) to handle tier selections.
+  - Automated deployment workflows (`.github/workflows`).
 
-Projects in this archive may include:
-
-* Machine Learning & Deep Learning
-* Computer Vision
-* Data Science & Analytics
-* Mathematical Visualizations
-* Python Applications
-* Web Development
-* Desktop Applications
-* Research Prototypes
-* Academic Coursework
-* Experimental Implementations
-
-## Structure
-
-Each project is contained within its own directory and may include:
-
-```text
-project-name/
-├── source code
-├── documentation
-├── assets
-├── requirements
-└── project-specific README
-```
-
-Individual projects may use different technologies, frameworks, and programming languages depending on their objectives.
-
-## Technologies Used
-
-Examples of technologies that may appear throughout this archive:
-
-* Python
-* JavaScript
-* TypeScript
-* React
-* Electron
-* Flask
-* FastAPI
-* PyTorch
-* TensorFlow
-* OpenCV
-* NumPy
-* Pandas
-* Scikit-Learn
-
-## Notes
-
-Some projects may:
-
-* Be incomplete or experimental.
-* Represent learning exercises.
-* Contain legacy code.
-* Have limited documentation.
-* Be superseded by newer implementations.
-
-They are retained primarily for historical, educational, and reference purposes.
-
-## Usage
-
-Navigate to the desired project directory and follow the instructions provided in that project's documentation.
-
-Where available:
-
-```bash
-git clone <repository-url>
-cd project-directory
-```
-
-Install dependencies according to the project's requirements before execution.
-
-## Disclaimer
-
-Archived projects may not reflect current coding practices, architectural standards, or the latest dependency versions. They are preserved to document development progress and experimentation over time.
-
-## Author
-
-**Dibyendu K. Mukherjee**
-
-GitHub: https://github.com/MrHeaven1y
+### 2. 📝 Full-Stack To-Do List Application (`todolist_app/`)
+A multi-tenant task manager web application featuring a NodeJS backend API server and a client-side user interface.
+* **Tech Stack**: NodeJS, Express, HTML, CSS, JavaScript.
+* **Features**:
+  - Task creation, completion toggles, and deletion.
+  - Express API backend serving data endpoints.
+  - Clean local backup structure.
 
 ---
 
-⭐ If you find any project interesting or useful, feel free to explore, fork, and learn from it.
+## 🛠️ How to Run
+
+### Landing Page
+Simply open `landing_page/index.html` directly in your browser. No server setup is required.
+
+### To-Do List App
+1. Navigate to the server folder:
+   ```bash
+   cd todolist_app/server
+   ```
+2. Install server dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the local server:
+   ```bash
+   npm start
+   ```
+4. Open the frontend in your browser to start managing your daily lists.
+
+---
+
+## 💡 Technologies Used Across the Archive
+
+* **Backend**: NodeJS, Express, FastAPI, Flask.
+* **Frontend**: HTML5, Vanilla CSS, JavaScript, Alpine.js, TailwindCSS.
+* **Deep Learning & ML**: PyTorch, TensorFlow, Keras, Scikit-Learn, Pandas.
+* **Deployment/Tooling**: GitHub Actions, Docker, Emscripten.
+
+---
+
+## 👥 Author
+
+**Dibyendu K. Mukherjee**  
+GitHub: [MrHeaven1y](https://github.com/MrHeaven1y)
